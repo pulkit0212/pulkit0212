@@ -1,5 +1,7 @@
 # Hi, I'm Pulkit Sharma
 
+**Available for immediate joining.**
+
 Senior Android Engineer based in Gurugram, India, with 6+ years of mobile development experience. I build reliable Android apps using Kotlin, Jetpack Compose and modern Android architecture, with a focus on offline workflows, performance and maintainability.
 
 ## Selected work
